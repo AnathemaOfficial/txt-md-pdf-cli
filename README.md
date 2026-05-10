@@ -56,7 +56,7 @@ python .\txtmdpdf.py .\documents -o .\pdfs --recursive --overwrite
 If the script lives somewhere else, call it by full path:
 
 ```powershell
-python "G:\SYF PROJECT\txt-md-pdf-cli\txtmdpdf.py" . -o .\pdfs --recursive --overwrite
+python "G:\PROJECT\txt-md-pdf-cli\txtmdpdf.py" . -o .\pdfs --recursive --overwrite
 ```
 
 The `.` means "use the folder I am currently in".
