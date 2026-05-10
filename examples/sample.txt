@@ -1,0 +1,6 @@
+Carnet de notes
+
+Ceci est un exemple de fichier texte.
+Le convertisseur conserve les lignes et ajoute une pagination simple.
+
+Les caracteres accentues comme e, a, c et u sont supportes pour les usages francais courants.
